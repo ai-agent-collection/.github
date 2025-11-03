@@ -1,0 +1,217 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 15vmin;
+  pointer-events: none;
+  margin-bottom: 20px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-header h1 {
+  margin: 20px 0;
+  font-size: 2rem;
+}
+
+.App-header h2 {
+  margin: 15px 0 10px 0;
+  font-size: 1.5rem;
+  color: #61dafb;
+}
+
+/* 计数器样式 */
+.counter-section {
+  margin: 30px 0;
+  padding: 20px;
+  border: 2px solid #61dafb;
+  border-radius: 10px;
+  background-color: rgba(97, 218, 251, 0.1);
+}
+
+.counter-section p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.counter-section button {
+  margin: 0 10px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.counter-section button:hover {
+  background-color: #21a9c7;
+}
+
+/* Todo列表样式 */
+.todo-section {
+  margin: 30px 0;
+  padding: 20px;
+  border: 2px solid #61dafb;
+  border-radius: 10px;
+  background-color: rgba(97, 218, 251, 0.1);
+  max-width: 500px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #61dafb;
+  border-radius: 5px;
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.todo-input input::placeholder {
+  color: #888;
+}
+
+.todo-input button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-input button:hover {
+  background-color: #21a9c7;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 5px 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.todo-list li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.todo-list li span {
+  flex: 1;
+  text-align: left;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.todo-list li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-list li button {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-list li button:hover {
+  background-color: #ff5252;
+}
+
+/* 链接样式 */
+.links {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.App-link {
+  color: #61dafb;
+  text-decoration: none;
+  padding: 10px 15px;
+  border: 1px solid #61dafb;
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+
+.App-link:hover {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .App-header {
+    padding: 10px;
+    font-size: calc(8px + 2vmin);
+  }
+  
+  .counter-section,
+  .todo-section {
+    margin: 20px 0;
+    padding: 15px;
+  }
+  
+  .todo-input {
+    flex-direction: column;
+  }
+  
+  .links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
